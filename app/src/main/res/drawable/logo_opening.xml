@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Kokaki logo: step, step, kick. It ends as the exact logo. Times match OPENING_MS in MainActivity. -->
+<animated-vector xmlns:aapt="http://schemas.android.com/aapt"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:width="240dp"
+            android:height="68.45dp"
+            android:viewportWidth="589.05"
+            android:viewportHeight="168">
+            <group android:translateY="-54">
+                <group
+                    android:name="leg1"
+                    android:pivotX="36"
+                    android:pivotY="146"
+                    android:scaleX="0"
+                    android:scaleY="0">
+                    <path android:fillColor="#8B4DE0" android:pathData="M26.2 150.99L57.26 212L92 212L92 190L70.74 190L45.8 141.01Z" />
+                </group>
+
+                <group
+                    android:name="leg2"
+                    android:pivotX="251"
+                    android:pivotY="146"
+                    android:scaleX="0"
+                    android:scaleY="0">
+                    <path android:fillColor="#12A150" android:pathData="M241.48 151.5L273.23 206.47L307.93 184.26L296.07 165.74L280.77 175.53L260.52 140.5Z" />
+                </group>
+
+                <group
+                    android:name="leg3"
+                    android:pivotX="467"
+                    android:pivotY="150"
+                    android:scaleX="0"
+                    android:scaleY="0">
+                    <path android:fillColor="#F2583A" android:pathData="M463.51 160.46L525.69 180.78L539.29 142.7L518.57 135.3L512.17 153.22L470.35 139.54Z" />
+                </group>
+
+                <path android:fillColor="#141416" android:pathData="M0 74H22V148L54 106H83L22 186V212H0ZM141 106H161A38 38 0 0 1 199 144V174A38 38 0 0 1 161 212H141A38 38 0 0 1 103 174V144A38 38 0 0 1 141 106ZM141 128A16 16 0 0 0 125 144V174A16 16 0 0 0 141 190H161A16 16 0 0 0 177 174V144A16 16 0 0 0 161 128ZM356.93 106H414.93V212H356.93A38 38 0 0 1 318.93 174V144A38 38 0 0 1 356.93 106ZM356.93 128A16 16 0 0 0 340.93 144V174A16 16 0 0 0 356.93 190H376.93A16 16 0 0 0 392.93 174V144A16 16 0 0 0 376.93 128ZM215 74H237V148L269 106H298L237 186V212H215ZM432.93 74H454.93V148L486.93 106H515.93L454.93 186V212H432.93ZM550.29 106H572.29V212H550.29Z" />
+                <path android:fillColor="#F2583A" android:pathData="M563.82 64.24L589.05 70.53L582.76 95.76L557.53 89.47Z" />
+            </group>
+        </vector>
+    </aapt:attr>
+
+    <target android:name="leg1">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator
+                    android:duration="250"
+                    android:interpolator="@android:interpolator/overshoot"
+                    android:propertyName="scaleX"
+                    android:startOffset="150"
+                    android:valueFrom="0"
+                    android:valueTo="1"
+                    android:valueType="floatType" />
+                <objectAnimator
+                    android:duration="250"
+                    android:interpolator="@android:interpolator/overshoot"
+                    android:propertyName="scaleY"
+                    android:startOffset="150"
+                    android:valueFrom="0"
+                    android:valueTo="1"
+                    android:valueType="floatType" />
+            </set>
+        </aapt:attr>
+    </target>
+
+    <target android:name="leg2">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator
+                    android:duration="250"
+                    android:interpolator="@android:interpolator/overshoot"
+                    android:propertyName="scaleX"
+                    android:startOffset="400"
+                    android:valueFrom="0"
+                    android:valueTo="1"
+                    android:valueType="floatType" />
+                <objectAnimator
+                    android:duration="250"
+                    android:interpolator="@android:interpolator/overshoot"
+                    android:propertyName="scaleY"
+                    android:startOffset="400"
+                    android:valueFrom="0"
+                    android:valueTo="1"
+                    android:valueType="floatType" />
+            </set>
+        </aapt:attr>
+    </target>
+
+    <target android:name="leg3">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator
+                    android:duration="350"
+                    android:interpolator="@android:interpolator/overshoot"
+                    android:propertyName="scaleX"
+                    android:startOffset="650"
+                    android:valueFrom="0"
+                    android:valueTo="1"
+                    android:valueType="floatType" />
+                <objectAnimator
+                    android:duration="350"
+                    android:interpolator="@android:interpolator/overshoot"
+                    android:propertyName="scaleY"
+                    android:startOffset="650"
+                    android:valueFrom="0"
+                    android:valueTo="1"
+                    android:valueType="floatType" />
+                <objectAnimator
+                    android:duration="350"
+                    android:interpolator="@android:interpolator/overshoot"
+                    android:propertyName="rotation"
+                    android:startOffset="650"
+                    android:valueFrom="55"
+                    android:valueTo="0"
+                    android:valueType="floatType" />
+            </set>
+        </aapt:attr>
+    </target>
+</animated-vector>

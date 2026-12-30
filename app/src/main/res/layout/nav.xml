@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/nav"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/nav_alarms"
+        style="@style/Nav"
+        android:drawableTop="@drawable/ic_alarm"
+        android:text="@string/alarms" />
+
+    <TextView
+        android:id="@+id/nav_audio"
+        style="@style/Nav"
+        android:drawableTop="@drawable/ic_note"
+        android:text="@string/audio" />
+</LinearLayout>

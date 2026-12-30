@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'dev.kokaki.alarm'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'dev.kokaki.alarm'
+        minSdk 26
+        targetSdk 36
+        versionCode 3
+        versionName '1.2'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+// The app itself uses no libraries. JUnit is only for the tests.
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+}

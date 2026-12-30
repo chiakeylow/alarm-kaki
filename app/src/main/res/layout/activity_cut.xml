@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="24dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="24dp">
+
+        <TextView
+            android:id="@+id/back"
+            style="@style/TextButton"
+            android:text="@string/back"
+            android:textColor="@color/grey" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/delete"
+            style="@style/TextButton"
+            android:text="@string/delete"
+            android:textColor="@color/red" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/name"
+                style="@style/Title"
+                android:ellipsize="end"
+                android:maxLines="2" />
+
+            <TextView
+                android:id="@+id/length"
+                style="@style/Small" />
+
+            <!-- The From and To boxes do the same job for screen readers. -->
+            <dev.kokaki.alarm.RangeBar
+                android:id="@+id/range"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:importantForAccessibility="no" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/Small"
+                    android:layout_width="52dp"
+                    android:labelFor="@+id/from"
+                    android:text="@string/from" />
+
+                <TextView
+                    android:id="@+id/from_minus"
+                    style="@style/Round"
+                    android:contentDescription="@string/from_earlier"
+                    android:text="@string/minus" />
+
+                <EditText
+                    android:id="@id/from"
+                    style="@style/TimeField"
+                    android:imeOptions="actionNext" />
+
+                <TextView
+                    android:id="@+id/from_plus"
+                    style="@style/Round"
+                    android:contentDescription="@string/from_later"
+                    android:text="@string/plus" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/Small"
+                    android:layout_width="52dp"
+                    android:labelFor="@+id/to"
+                    android:text="@string/to" />
+
+                <TextView
+                    android:id="@+id/to_minus"
+                    style="@style/Round"
+                    android:contentDescription="@string/to_earlier"
+                    android:text="@string/minus" />
+
+                <EditText
+                    android:id="@id/to"
+                    style="@style/TimeField"
+                    android:imeOptions="actionDone" />
+
+                <TextView
+                    android:id="@+id/to_plus"
+                    style="@style/Round"
+                    android:contentDescription="@string/to_later"
+                    android:text="@string/plus" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/Title"
+                        android:text="@string/loop"
+                        android:textSize="18sp" />
+
+                    <TextView
+                        android:id="@+id/loop_help"
+                        style="@style/Small" />
+                </LinearLayout>
+
+                <Switch
+                    android:id="@+id/loop"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:minHeight="48dp"
+                    android:contentDescription="@string/loop" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/play"
+        style="@style/SoftButton"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:text="@string/play" />
+
+    <TextView
+        android:id="@+id/use"
+        style="@style/BigButton"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="24dp"
+        android:text="@string/use_for_alarm" />
+</LinearLayout>
